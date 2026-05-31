@@ -1,11 +1,30 @@
-E-Commerce Funnel and Revenue Analysis (BigQuery)
+# E-Commerce Funnel & Revenue Analysis
 
-This project analyzes e-commerce user behavior and revenue performance using Google BigQuery. The objective was to evaluate sales funnel efficiency, identify where users drop off, assess marketing channel performance, and determine whether customer acquisition efforts are financially sustainable. The analysis was conducted on event-level user data covering the last 30 days, including page views, add to cart actions, checkout starts, payment information submissions, and completed purchases.
+## 📌 About
+This project analyzes e-commerce user behavior and revenue performance using Google BigQuery. The objective is to evaluate sales funnel efficiency, identify user drop-offs, assess marketing channel performance, and determine the financial sustainability of customer acquisition efforts. The analysis was conducted on event-level user data covering a 30-day period, including page views, add-to-cart actions, checkout starts, payment information submissions, and completed purchases.
 
-Using SQL in BigQuery, I calculated funnel stage counts and conversion rates between each stage to measure overall performance. The analysis showed an overall conversion rate of approximately 17 percent, with a strong checkout-to-purchase conversion rate of around 80 percent, indicating that the payment process is technically efficient and not a major friction point. I further segmented the funnel by traffic source to compare marketing channel effectiveness and found that while social media drives high traffic volume, it converts at a lower rate compared to email, which demonstrates stronger purchase intent.
+## 🚀 Key Insights & Findings
+- **Funnel Conversion:** The overall conversion rate is ~17%, with a strong checkout-to-purchase conversion rate of ~80%, indicating an efficient payment process.
+- **Traffic Source Segmentation:** Social media drives high traffic volume but converts at a lower rate compared to email, which demonstrates significantly stronger purchase intent.
+- **Revenue Metrics:** Analyzed total revenue, buyers, average order value (AOV), revenue per visitor, and revenue per buyer.
+- **Time-to-Conversion:** Evaluated the time it takes users to move from the initial visit to a completed purchase.
+- **Customer Retention:** Identified an absence of repeat purchases during the observed period, highlighting a major opportunity to improve customer lifetime value (LTV).
 
-In addition to funnel performance, I analyzed revenue metrics including total revenue, total buyers, average order value, revenue per visitor, and revenue per buyer. Time-to-conversion analysis was also performed to understand how long users take to move from initial visit to purchase. A key finding was the absence of repeat purchases during the observed period, highlighting a significant opportunity to improve customer retention and increase lifetime value.
+## 💡 Strategic Recommendations
+1. **Focus on Retention:** Shift focus toward retention strategies rather than redesigning the checkout experience, which is already highly optimized.
+2. **Optimize Marketing Spend:** Prioritize high-intent channels like email. Refine social media strategies toward retargeting rather than broad top-of-funnel traffic acquisition.
+3. **Monitor CAC:** Ensure customer acquisition costs (CAC) remain profitable relative to the Average Order Value (AOV).
 
-Based on the findings, the primary recommendation is to focus on retention strategies rather than redesigning the checkout experience, which is already performing well. Marketing spend should be optimized by prioritizing high-intent channels such as email and refining social strategies toward retargeting rather than broad traffic acquisition. Monitoring customer acquisition cost relative to average order value is also critical to ensure profitable growth.
+## 🛠️ Tech Stack
+- **Database / Data Warehouse:** Google BigQuery
+- **Language:** Advanced SQL
+- **Skills Demonstrated:** Funnel Modeling, Revenue Analysis, Marketing Performance Evaluation, Data-Driven Business Strategy
 
-This project demonstrates advanced SQL querying in BigQuery, funnel modeling, revenue analysis, marketing performance evaluation, and the ability to translate technical insights into strategic business recommendations.
+## 📂 Repository Structure
+- `sql/`: Contains all the SQL scripts used to query Google BigQuery.
+  - `conversion_rates_through_funnel.sql`
+  - `define_sales_funnel_stages.sql`
+  - `funnel_by_source.sql`
+  - `funnel_counts_last_30_days.sql`
+  - `revenue_funnel_analysis.sql`
+  - `time_to_conversion_analysis.sql`
