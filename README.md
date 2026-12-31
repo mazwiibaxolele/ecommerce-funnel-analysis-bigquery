@@ -53,5 +53,5 @@ Worked entirely in **BigQuery with advanced SQL** over event-level data (page vi
 
 ---
 
-**Baxolele Mazwi** — BSc Construction student at Wits & aspiring data scientist
+**Baxolele Mazwi** — Wits BSc Construction Studies Graduand | Accepted 2027 Wits PGDip in Data Science
 [Portfolio](https://mazwiibaxolele.github.io/mazwi-portfolio/) · [LinkedIn](https://linkedin.com/in/baxolele-mazwi-9b2322267)
